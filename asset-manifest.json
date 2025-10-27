@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/siddhirawat-2006/my-react-app.git/static/css/main.e6c13ad2.css",
+    "main.js": "/siddhirawat-2006/my-react-app.git/static/js/main.bdb46313.js",
+    "static/js/453.311b3dbc.chunk.js": "/siddhirawat-2006/my-react-app.git/static/js/453.311b3dbc.chunk.js",
+    "index.html": "/siddhirawat-2006/my-react-app.git/index.html",
+    "main.e6c13ad2.css.map": "/siddhirawat-2006/my-react-app.git/static/css/main.e6c13ad2.css.map",
+    "main.bdb46313.js.map": "/siddhirawat-2006/my-react-app.git/static/js/main.bdb46313.js.map",
+    "453.311b3dbc.chunk.js.map": "/siddhirawat-2006/my-react-app.git/static/js/453.311b3dbc.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.bdb46313.js"
+  ]
+}
